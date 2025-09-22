@@ -109,7 +109,8 @@
   .input-group i {
     position: absolute;
     left: 15px;
-    top: 42px;
+    top: 50%;  /* Center vertically */
+    transform: translateY(-50%); /* Adjust for exact center */
     color: var(--gray);
     z-index: 1;
   }
@@ -505,7 +506,7 @@
   }
   
   .holiday-box {
-    background: pink;
+    background:  rgb(190, 180, 231);
     border: 1px solid black;
   }
   
